@@ -6,6 +6,8 @@
 
 The workflow runs in [Alfred](https://www.alfredapp.com/) and uses [mpv](https://mpv.io/) to play live streams.
 
+![RadioFlow in Alfred on a MacBook, showing favourite stations after typing rd](docs/RadioFlow%20-%20Promo%20Image%201.png)
+
 ## What it does
 
 - Find radio stations by name and browse stations available near you.
@@ -73,4 +75,3 @@ Open **Settings** from the main `rd` menu. Choose **Back up RadioFlow** to expor
 <!-- Add the published RadioFlow website URL here when it is ready. -->
 
 <!-- Add the published Help & Guides URL here when it is ready. -->
-
