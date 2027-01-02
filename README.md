@@ -17,6 +17,7 @@ It runs in [Alfred](https://www.alfredapp.com/) and uses [mpv](https://mpv.io/) 
 - [Station discovery and favourites](#station-discovery-and-favourites)
 - [Track information](#track-information)
 - [Recording](#recording)
+- [Menu bar shortcut](#menu-bar-shortcut)
 - [Back up or restore your data](#back-up-or-restore-your-data)
 - [Version history](#version-history)
 - [Website and help](#website-and-help)
@@ -24,7 +25,7 @@ It runs in [Alfred](https://www.alfredapp.com/) and uses [mpv](https://mpv.io/) 
 ## What it does
 
 - Find stations by name and browse stations near you.
-- Save stations to favourites and organize how they appear.
+- Save stations to favourites, group saved stations into folders, and choose how favourites appear.
 - Play and stop live radio from Alfred.
 - See track details when a station provides them, then search music services for the track.
 - Rename stations and use custom station logos.
@@ -68,7 +69,7 @@ Choose a station to open its options. Select the play action to start it; the ma
 
 ### Station discovery and favourites
 
-Browse nearby stations with `rd all`, or type a station name after `rd` to search. Add a station to favourites from its options. Use `rd saved` to browse your complete saved-station list.
+Browse nearby stations with `rd all`, or type a station name after `rd` to search. Add a station to favourites from its options. Use `rd saved` to browse your complete saved-station list, create folders, and move stations into folders. In Settings → Favourite list, choose the order used by the main `rd` list and open **Reorder favourites** to arrange them manually. Folder browsing follows the selected favourite order; use that folder’s settings to set a custom order for its stations.
 
 ### Track information
 
@@ -78,9 +79,13 @@ RadioFlow displays track information when a station includes it in its stream me
 
 Enable recording in Settings. When a station is playing, choose **Record Radio** to start recording. RadioFlow saves the recording as an MP3 in your chosen folder. Install FFmpeg for recording support.
 
+### Menu bar shortcut
+
+Enable **Add RadioFlow to menu bar** in Settings. On first use, macOS asks for permission to send the Escape key to Alfred so the menu bar item can hide it. Allow **RadioFlow Menu Bar** under **System Settings → Privacy & Security → Device Control and Data Access**. The helper app is saved at `~/Applications/RadioFlow Menu Bar.app`.
+
 ### Back up or restore your data
 
-Open **Settings** from the main `rd` menu. Choose **Back up RadioFlow** to export your stations, station logos, favourites, and preferences. Choose **Import a backup** to restore an exported `.radioflowbackup` file. This is a RadioFlow backup file, not a ZIP archive.
+Open **Settings** from the main `rd` menu. Choose **Back up RadioFlow** to export your stations, station logos, favourites, folders, custom station ordering, and preferences. Choose **Import a backup** to restore an exported `.radioflowbackup` file. This is a RadioFlow backup file, not a ZIP archive.
 
 ## Version history
 
@@ -88,7 +93,11 @@ Open **Settings** from the main `rd` menu. Choose **Back up RadioFlow** to expor
 
 - Record a live station as an MP3, with recording controls and a selectable save folder.
 - Add an optional RadioFlow menu bar shortcut for Alfred.
+- Use a dedicated helper and native keyboard events for more reliable menu bar show and hide.
 - Set a sleep timer that continues after Alfred closes.
+- Group saved stations into folders and reorder stations within each folder.
+- Choose and manually reorder the favourites shown in the main `rd` list.
+- Back up and restore folders and custom station ordering.
 
 ### 0.2.0
 
