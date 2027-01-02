@@ -1,6 +1,6 @@
 # RadioFlow
 
-![RadioFlow](docs/RadioFlow%20-%20Full%20App%20Logo.png)
+![RadioFlow](docs/RadioFlow%20-%20Full%20App%20Logo%20%28Dark%20Background%29.png)
 
 **Internet radio from your Mac keyboard.** RadioFlow is an Alfred workflow for finding, saving, and playing internet radio stations without opening a separate radio app.
 
